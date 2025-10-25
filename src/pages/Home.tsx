@@ -53,7 +53,9 @@ const Home = () => {
           backgroundAttachment: 'fixed'
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/60 to-primary/80"></div>
+  <div className="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/60 to-primary/80"></div>
+  {/* Warm red-yellow animated overlay */}
+  <div className="absolute inset-0 hero-animated-ry"></div>
         
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
@@ -102,7 +104,7 @@ const Home = () => {
           {[...Array(20)].map((_, i) => (
             <motion.div
               key={i}
-              className="absolute w-2 h-2 bg-secondary/30 rounded-full"
+                className="absolute w-2 h-2 rounded-full particle-ry"
               initial={{
                 x: Math.random() * window.innerWidth,
                 y: window.innerHeight + 100,

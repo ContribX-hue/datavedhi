@@ -68,7 +68,19 @@ const Events = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="section-academic hero-gradient text-white">
+      <section className="section-academic hero-gradient text-white relative overflow-hidden">
+        <div className="absolute inset-0 hero-animated-ry"></div>
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          {[...Array(16)].map((_, i) => (
+            <motion.div
+              key={i}
+              className="absolute w-2 h-2 rounded-full particle-ry"
+              initial={{ x: Math.random() * window.innerWidth, y: window.innerHeight + 100, opacity: 0 }}
+              animate={{ y: -100, x: Math.random() * window.innerWidth, opacity: [0.6, 0.95, 0.6] }}
+              transition={{ duration: Math.random() * 10 + 8, repeat: Infinity, ease: 'linear' }}
+            />
+          ))}
+        </div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
