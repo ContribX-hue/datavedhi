@@ -12,6 +12,15 @@ const Events = () => {
 
   const pastEvents = [
     {
+      title: 'Contribix 2025',
+      date: 'OCTOBER 24-25, 2025',
+      time: '10:00 AM - 4:00 PM',
+      location: 'Nalanda Auditorium, VBIT',
+      attendees: '300+',
+      description: 'Contribix 2024 was a groundbreaking open-source contribution workshop that brought together students passionate about collaborative development. The event featured hands-on sessions on Git, GitHub workflows, and real-world contribution practices. Participants learned about the importance of documentation, code review processes, and how to make meaningful contributions to open-source projects. The highlight was a live coding session where students contributed to actual open-source repositories, gaining practical experience in the open-source ecosystem.',
+      image: 'https://img-c.udemycdn.com/course/750x422/3352204_9c9a_20.jpg'
+    },
+    {
       title: 'DATA.LINK',
       date: 'March 15, 2024',
       time: '9:00 AM - 5:00 PM',
