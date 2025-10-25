@@ -56,12 +56,19 @@ const Contact = () => {
       details: 'Vignana Bharathi Institute of Technology',
       description: 'Hyderabad'
     }
+    ,
+    {
+      icon: Instagram,
+      title: 'Instagram',
+      details: 'https://www.instagram.com/datavedhi.club/',
+      description: 'Follow us on Instagram for updates and event highlights'
+    }
   ];
 
   const socialLinks = [
     { icon: Facebook, href: '#', label: 'Facebook', color: 'hover:text-blue-600' },
     { icon: Twitter, href: '#', label: 'Twitter', color: 'hover:text-blue-400' },
-    { icon: Instagram, href: '#', label: 'Instagram', color: 'hover:text-pink-600' },
+    { icon: Instagram, href: 'https://www.instagram.com/datavedhi.club/', label: 'Instagram', color: 'hover:text-pink-600' },
     { icon: Linkedin, href: '#', label: 'LinkedIn', color: 'hover:text-blue-700' },
   ];
 
@@ -106,7 +113,7 @@ const Contact = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <div className="card-academic">
+              <div className="card-academic bg-gradient-to-br from-green-50 to-green-100/90 dark:from-green-900/20 dark:to-green-800/30 backdrop-blur-sm">
                 <h2 className="text-3xl font-bold mb-6 text-foreground">Send us a Message</h2>
                 <p className="text-muted-foreground mb-8 leading-relaxed">
                   Have a question, suggestion, or want to collaborate? We'd love to hear from you. 
@@ -222,6 +229,24 @@ const Contact = () => {
                     </div>
                   </motion.div>
                 ))}
+                <div className="pt-4">
+                  <h4 className="text-sm font-medium mb-2 text-foreground">Follow us</h4>
+                  <div className="flex items-center space-x-4">
+                    {socialLinks.map((s) => (
+                      <a
+                        key={s.label}
+                        href={s.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={s.label}
+                        className={`text-foreground/90 ${s.color} transition-colors`}
+                      >
+                        <s.icon className="h-6 w-6" />
+                        <span className="sr-only">{s.label}</span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
               </div>
             </motion.div>
           </div>
